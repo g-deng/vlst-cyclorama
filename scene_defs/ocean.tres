@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SceneDef" format=3 uid="uid://b8p0wdapd2u6s"]
+
+[ext_resource type="Script" uid="uid://d31y18ipn4xe2" path="res://scripts/scene_def.gd" id="1_def"]
+[ext_resource type="Texture2D" uid="uid://dnl6eejmjcpot" path="res://assets/ocean2.png" id="2_fcpuv"]
+
+[resource]
+script = ExtResource("1_def")
+id = &"ocean"
+sky = ExtResource("2_fcpuv")
+sun_rotation_deg = Vector3(5, 0, 0)
+sun_color = Color(1, 0.8, 0.6, 1)
+sun_energy = 0.8

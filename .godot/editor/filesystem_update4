@@ -1,0 +1,11 @@
+res://aSCENES/proofOfConcept.tscn
+res://openxr_action_map.tres
+res://GVassets/shaders/glassy.tres
+res://addons/godot-xr-tools/hands/animations/left/hand_blend_tree.tres
+res://addons/godot-xr-tools/hands/animations/right/hand_blend_tree.tres
+res://aSCENES/miniMountainsShader.gdshader
+res://aSCENES/finalProj.tscn
+res://scripts/orb_trigger.gd
+res://scripts/scene_manager.gd
+res://scene_defs/ocean.tres
+res://scene_defs/space.tres
