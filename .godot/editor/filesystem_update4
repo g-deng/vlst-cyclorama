@@ -9,3 +9,7 @@ res://scripts/orb_trigger.gd
 res://scripts/scene_manager.gd
 res://scene_defs/ocean.tres
 res://scene_defs/space.tres
+res://GVstaging.tscn
+res://addons/godot-xr-tools/staging/loading_screen/loading_screen_shader.tres
+res://addons/godot-xr-tools/misc/hold_button_visualshader.tres
+res://addons/godot-xr-tools/materials/highlight.tres
