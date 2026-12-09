@@ -1,14 +1,16 @@
-[gd_resource type="Resource" script_class="SceneDef" format=3 uid="uid://d1kq2gjjn8ktj"]
+[gd_resource type="Resource" script_class="SceneDef" format=3 uid="uid://br1pc8ge0hsks"]
 
-[ext_resource type="Script" uid="uid://d31y18ipn4xe2" path="res://scripts/scene_def.gd" id="1_def"]
-[ext_resource type="Texture2D" uid="uid://bc6ec3wu56tln" path="res://assets/space.png" id="2_sky"]
+[ext_resource type="Script" uid="uid://d31y18ipn4xe2" path="res://scripts/scene_def.gd" id="1_14mb6"]
+[ext_resource type="Texture2D" uid="uid://egchc13rpg0l" path="res://assets/space-project-panorama.png" id="2_wtci3"]
+[ext_resource type="Texture2D" uid="uid://bc6ec3wu56tln" path="res://assets/space.png" id="3_8q57n"]
 
 [resource]
-script = ExtResource("1_def")
+script = ExtResource("1_14mb6")
 id = &"space"
-sky = ExtResource("2_sky")
-show_asteroid = true
-show_tree = true
+color = Color(0.62, 0.45, 1, 1)
+sky = ExtResource("2_wtci3")
+sky_modeled = ExtResource("3_8q57n")
+models = Array[StringName]([&"asteroid", &"tree", &"space_particles"])
 sun_rotation_deg = Vector3(-9.7, 100, 0)
 sun_energy = 2.0
 ambient_energy = 0.1

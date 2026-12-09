@@ -1,12 +1,16 @@
 [gd_resource type="Resource" script_class="SceneDef" format=3 uid="uid://b8p0wdapd2u6s"]
 
 [ext_resource type="Script" uid="uid://d31y18ipn4xe2" path="res://scripts/scene_def.gd" id="1_def"]
-[ext_resource type="Texture2D" uid="uid://c28oktsfvo7s2" path="res://assets/island-close.png" id="2_fcpuv"]
+[ext_resource type="Texture2D" uid="uid://thhcdl85kaq7" path="res://assets/island-project-panorama.png" id="2_7h0e0"]
+[ext_resource type="Texture2D" uid="uid://c3t54hufebv27" path="res://assets/island-model-panorama.png" id="3_7h0e0"]
 
 [resource]
 script = ExtResource("1_def")
 id = &"ocean"
-sky = ExtResource("2_fcpuv")
+color = Color(0.2, 0.85, 0.75, 1)
+sky = ExtResource("2_7h0e0")
+sky_modeled = ExtResource("3_7h0e0")
+models = Array[StringName]([&"tree", &"island", &"ocean_particles"])
 sun_rotation_deg = Vector3(5, 0, 0)
 sun_color = Color(1, 0.8, 0.6, 1)
 sun_energy = 0.8

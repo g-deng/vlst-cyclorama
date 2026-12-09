@@ -7,11 +7,20 @@
 [ext_resource type="Script" uid="uid://dcxlvt6nybc88" path="res://scripts/scene_manager.gd" id="4_rcjnc"]
 [ext_resource type="PackedScene" uid="uid://cju0mh83vf7q6" path="res://assets/tree.glb" id="5_sxfo5"]
 [ext_resource type="PackedScene" uid="uid://bttnay87lciyt" path="res://assets/asteroid.glb" id="6_exjmi"]
-[ext_resource type="PackedScene" uid="uid://cxb1tg14hccra" path="res://GVassets/orbii.glb" id="7_r007o"]
-[ext_resource type="Script" uid="uid://dvt2q02te7rrm" path="res://scripts/orb_trigger.gd" id="8_535pa"]
+[ext_resource type="PackedScene" uid="uid://c3m0yx7ydqv05" path="res://assets/island.glb" id="8_r007o"]
 [ext_resource type="Resource" uid="uid://b8p0wdapd2u6s" path="res://scene_defs/ocean.tres" id="9_rkocw"]
-[ext_resource type="Resource" uid="uid://d1kq2gjjn8ktj" path="res://scene_defs/space.tres" id="10_yi2ci"]
+[ext_resource type="PackedScene" uid="uid://22k366puyghg" path="res://assets/pyramids.glb" id="9_yi2ci"]
+[ext_resource type="Resource" uid="uid://b2falp7cmcqxs" path="res://scene_defs/desert.tres" id="10_yi2ci"]
 [ext_resource type="PackedScene" uid="uid://drlo3kyjrhugg" path="res://assets/room.glb" id="12_exjmi"]
+[ext_resource type="Resource" uid="uid://br1pc8ge0hsks" path="res://scene_defs/space.tres" id="14_j5uhd"]
+[ext_resource type="Script" uid="uid://ty460qsoq5np" path="res://scripts/room_shell.gd" id="20_shell"]
+[ext_resource type="Script" uid="uid://beddi2b8tlt2y" path="res://scripts/hex_wall.gd" id="21_wall"]
+[ext_resource type="Script" uid="uid://dyfspll5e4wfr" path="res://scripts/sfx.gd" id="22_sfx"]
+[ext_resource type="Script" uid="uid://bgmavu7run6vb" path="res://scripts/terminal.gd" id="23_term"]
+[ext_resource type="Script" uid="uid://dgkp40h35dw3t" path="res://scripts/orb_holder.gd" id="24_hold"]
+[ext_resource type="Script" uid="uid://dtpn2rg28yhu6" path="res://scripts/orb.gd" id="25_orb"]
+[ext_resource type="Script" uid="uid://rqd8pa8msnli" path="res://scripts/ambient_particles.gd" id="26_part"]
+[ext_resource type="Script" uid="uid://b11ak60qrcsmh" path="res://scripts/room_director.gd" id="27_dir"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_idyh3"]
 ground_bottom_color = Color(0.27194035, 0.23211601, 0.18733281, 1)
@@ -24,65 +33,65 @@ background_mode = 2
 sky = SubResource("Sky_3haxk")
 tonemap_mode = 2
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_sxfo5"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_eam8k"]
 animation = &"Grip"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_exjmi"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_tg4ht"]
 animation = &"Grip"
 
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_r007o"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_c4fpn"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Little_Distal_L", "Armature/Skeleton3D:Little_Intermediate_L", "Armature/Skeleton3D:Little_Metacarpal_L", "Armature/Skeleton3D:Little_Proximal_L", "Armature/Skeleton3D:Middle_Distal_L", "Armature/Skeleton3D:Middle_Intermediate_L", "Armature/Skeleton3D:Middle_Metacarpal_L", "Armature/Skeleton3D:Middle_Proximal_L", "Armature/Skeleton3D:Ring_Distal_L", "Armature/Skeleton3D:Ring_Intermediate_L", "Armature/Skeleton3D:Ring_Metacarpal_L", "Armature/Skeleton3D:Ring_Proximal_L", "Armature/Skeleton3D:Thumb_Distal_L", "Armature/Skeleton3D:Thumb_Metacarpal_L", "Armature/Skeleton3D:Thumb_Proximal_L", "Armature/Skeleton:Little_Distal_L", "Armature/Skeleton:Little_Intermediate_L", "Armature/Skeleton:Little_Proximal_L", "Armature/Skeleton:Middle_Distal_L", "Armature/Skeleton:Middle_Intermediate_L", "Armature/Skeleton:Middle_Proximal_L", "Armature/Skeleton:Ring_Distal_L", "Armature/Skeleton:Ring_Intermediate_L", "Armature/Skeleton:Ring_Proximal_L", "Armature/Skeleton:Thumb_Distal_L", "Armature/Skeleton:Thumb_Proximal_L"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_535pa"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_e6l1r"]
 animation = &"Grip 5"
 
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_rkocw"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_f71xc"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Index_Distal_L", "Armature/Skeleton3D:Index_Intermediate_L", "Armature/Skeleton3D:Index_Metacarpal_L", "Armature/Skeleton3D:Index_Proximal_L", "Armature/Skeleton:Index_Distal_L", "Armature/Skeleton:Index_Intermediate_L", "Armature/Skeleton:Index_Proximal_L"]
 
-[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yi2ci"]
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_dx7cv"]
 graph_offset = Vector2(-536, 11)
-nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_sxfo5")
+nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_eam8k")
 nodes/ClosedHand1/position = Vector2(-600, 300)
-nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_exjmi")
+nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_tg4ht")
 nodes/ClosedHand2/position = Vector2(-360, 300)
-nodes/Grip/node = SubResource("AnimationNodeBlend2_r007o")
+nodes/Grip/node = SubResource("AnimationNodeBlend2_c4fpn")
 nodes/Grip/position = Vector2(0, 20)
-nodes/OpenHand/node = SubResource("AnimationNodeAnimation_535pa")
+nodes/OpenHand/node = SubResource("AnimationNodeAnimation_e6l1r")
 nodes/OpenHand/position = Vector2(-600, 100)
-nodes/Trigger/node = SubResource("AnimationNodeBlend2_rkocw")
+nodes/Trigger/node = SubResource("AnimationNodeBlend2_f71xc")
 nodes/Trigger/position = Vector2(-360, 20)
 node_connections = [&"output", 0, &"Grip", &"Grip", 0, &"Trigger", &"Grip", 1, &"ClosedHand2", &"Trigger", 0, &"OpenHand", &"Trigger", 1, &"ClosedHand1"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_j5uhd"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qgi6f"]
 animation = &"Grip"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_w37qp"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_atqyx"]
 animation = &"Grip"
 
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_it6ga"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_g6sla"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Little_Distal_R", "Armature/Skeleton3D:Little_Intermediate_R", "Armature/Skeleton3D:Little_Metacarpal_R", "Armature/Skeleton3D:Little_Proximal_R", "Armature/Skeleton3D:Middle_Distal_R", "Armature/Skeleton3D:Middle_Intermediate_R", "Armature/Skeleton3D:Middle_Metacarpal_R", "Armature/Skeleton3D:Middle_Proximal_R", "Armature/Skeleton3D:Ring_Distal_R", "Armature/Skeleton3D:Ring_Intermediate_R", "Armature/Skeleton3D:Ring_Metacarpal_R", "Armature/Skeleton3D:Ring_Proximal_R", "Armature/Skeleton3D:Thumb_Distal_R", "Armature/Skeleton3D:Thumb_Metacarpal_R", "Armature/Skeleton3D:Thumb_Proximal_R", "Armature/Skeleton:Little_Distal_R", "Armature/Skeleton:Little_Intermediate_R", "Armature/Skeleton:Little_Proximal_R", "Armature/Skeleton:Middle_Distal_R", "Armature/Skeleton:Middle_Intermediate_R", "Armature/Skeleton:Middle_Proximal_R", "Armature/Skeleton:Ring_Distal_R", "Armature/Skeleton:Ring_Intermediate_R", "Armature/Skeleton:Ring_Proximal_R", "Armature/Skeleton:Thumb_Distal_R", "Armature/Skeleton:Thumb_Proximal_R"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ep7t1"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0br2f"]
 animation = &"Grip 5"
 
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_eam8k"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_rg2e0"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Index_Distal_R", "Armature/Skeleton3D:Index_Intermediate_R", "Armature/Skeleton3D:Index_Metacarpal_R", "Armature/Skeleton3D:Index_Proximal_R", "Armature/Skeleton:Index_Distal_R", "Armature/Skeleton:Index_Intermediate_R", "Armature/Skeleton:Index_Proximal_R"]
 
-[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_tg4ht"]
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_qq5uk"]
 graph_offset = Vector2(-552.664, 107.301)
-nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_j5uhd")
+nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_qgi6f")
 nodes/ClosedHand1/position = Vector2(-600, 300)
-nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_w37qp")
+nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_atqyx")
 nodes/ClosedHand2/position = Vector2(-360, 300)
-nodes/Grip/node = SubResource("AnimationNodeBlend2_it6ga")
+nodes/Grip/node = SubResource("AnimationNodeBlend2_g6sla")
 nodes/Grip/position = Vector2(0, 40)
-nodes/OpenHand/node = SubResource("AnimationNodeAnimation_ep7t1")
+nodes/OpenHand/node = SubResource("AnimationNodeAnimation_0br2f")
 nodes/OpenHand/position = Vector2(-600, 100)
-nodes/Trigger/node = SubResource("AnimationNodeBlend2_eam8k")
+nodes/Trigger/node = SubResource("AnimationNodeBlend2_rg2e0")
 nodes/Trigger/position = Vector2(-360, 40)
 node_connections = [&"output", 0, &"Grip", &"Grip", 0, &"Trigger", &"Grip", 1, &"ClosedHand2", &"Trigger", 0, &"OpenHand", &"Trigger", 1, &"ClosedHand1"]
 
@@ -118,7 +127,7 @@ shadow_enabled = true
 directional_shadow_max_distance = 1113.0
 
 [node name="XROrigin3D" parent="." index="3"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39961505, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39961505, 1.3)
 
 [node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftHand/Hand_Nails_low_L/Armature" index="0"]
 bones/0/scale = Vector3(1, 0.9999999, 0.99999994)
@@ -141,7 +150,7 @@ bones/20/scale = Vector3(0.99999994, 0.99999994, 1)
 bones/23/scale = Vector3(0.9999999, 0.9999999, 1)
 
 [node name="AnimationTree" parent="XROrigin3D/LeftHand/LeftHand" index="1"]
-tree_root = SubResource("AnimationNodeBlendTree_yi2ci")
+tree_root = SubResource("AnimationNodeBlendTree_dx7cv")
 
 [node name="Skeleton3D" parent="XROrigin3D/RightHand/right hand/RightHand/Hand_Nails_low_R/Armature" index="0"]
 bones/0/scale = Vector3(1, 0.9999999, 0.99999994)
@@ -164,7 +173,7 @@ bones/20/scale = Vector3(0.99999994, 0.99999994, 1)
 bones/23/scale = Vector3(0.9999999, 0.9999999, 1)
 
 [node name="AnimationTree" parent="XROrigin3D/RightHand/right hand/RightHand" index="1"]
-tree_root = SubResource("AnimationNodeBlendTree_tg4ht")
+tree_root = SubResource("AnimationNodeBlendTree_qq5uk")
 
 [node name="ball" parent="XROrigin3D/PlayerBody/ball" index="0"]
 autoplay = &"roll"
@@ -191,12 +200,13 @@ visible = false
 [node name="CollisionShape3D" type="CollisionShape3D" parent="(FLOOR)StaticBody3D" index="1" unique_id=2145951031]
 shape = SubResource("WorldBoundaryShape3D_3haxk")
 
-[node name="SceneManager" type="Node" parent="." index="7" unique_id=353731276 node_paths=PackedStringArray("world_environment", "sun", "asteroid", "tree")]
+[node name="SceneManager" type="Node" parent="." index="7" unique_id=353731276 node_paths=PackedStringArray("world_environment", "sun", "models", "room")]
 script = ExtResource("4_rcjnc")
 world_environment = NodePath("../WorldEnvironment")
 sun = NodePath("../DirectionalLight3D")
-asteroid = NodePath("../asteroid")
-tree = NodePath("../tree")
+models = [NodePath("../asteroid"), NodePath("../tree"), NodePath("../island"), NodePath("../pyramids"), NodePath("../space_particles"), NodePath("../desert_particles"), NodePath("../ocean_particles")]
+fade_time = 1.0
+room = NodePath("../room")
 
 [node name="tree" parent="." index="8" unique_id=1284962813 instance=ExtResource("5_sxfo5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
@@ -207,22 +217,86 @@ surface_material_override/0 = SubResource("StandardMaterial3D_rcjnc")
 [node name="asteroid" parent="." index="9" unique_id=504265341 instance=ExtResource("6_exjmi")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Area3DOcean" type="Area3D" parent="." index="10" unique_id=336938922]
-script = ExtResource("8_535pa")
-target = ExtResource("9_rkocw")
+[node name="island" parent="." index="10" unique_id=1254177742 instance=ExtResource("8_r007o")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="oceanTrigger" parent="Area3DOcean" index="0" unique_id=1859475838 instance=ExtResource("7_r007o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -1)
-
-[node name="Area3DSpace" type="Area3D" parent="." index="11" unique_id=1828297133]
-script = ExtResource("8_535pa")
-target = ExtResource("10_yi2ci")
-
-[node name="spaceTrigger" parent="Area3DSpace" index="0" unique_id=217661734 instance=ExtResource("7_r007o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 1)
+[node name="pyramids" parent="." index="11" unique_id=1228433802 instance=ExtResource("9_yi2ci")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="room" parent="." index="12" unique_id=1963507292 instance=ExtResource("12_exjmi")]
-transform = Transform3D(7.62, 0, 0, 0, 7.62, 0, 0, 0, 7.62, 0, -8.563034, 0)
+visible = false
+
+[node name="RoomShell" type="Node3D" parent="." index="13" unique_id=561604706]
+script = ExtResource("20_shell")
+
+[node name="HexWall" type="MeshInstance3D" parent="." index="14" unique_id=1160837907]
+script = ExtResource("21_wall")
+pane_style = 1
+
+[node name="Sfx" type="Node" parent="." index="15" unique_id=1991682332]
+script = ExtResource("22_sfx")
+
+[node name="Dais" type="Node3D" parent="." index="16" unique_id=1814779927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+
+[node name="Terminal" type="Node3D" parent="Dais" index="0" unique_id=1801712906]
+script = ExtResource("23_term")
+
+[node name="PedestalSpace" type="Node3D" parent="Dais" index="1" unique_id=1478382207 node_paths=PackedStringArray("initial_orb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.779, 0, 0.45)
+script = ExtResource("24_hold")
+initial_orb = NodePath("../../Orbs/OrbSpace")
+
+[node name="PedestalDesert" type="Node3D" parent="Dais" index="2" unique_id=1451646052 node_paths=PackedStringArray("initial_orb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.779, 0, 0.45)
+script = ExtResource("24_hold")
+initial_orb = NodePath("../../Orbs/OrbDesert")
+
+[node name="PedestalOcean" type="Node3D" parent="Dais" index="3" unique_id=1289461370 node_paths=PackedStringArray("initial_orb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9)
+script = ExtResource("24_hold")
+initial_orb = NodePath("../../Orbs/OrbOcean")
+
+[node name="Orbs" type="Node3D" parent="." index="17" unique_id=937552238]
+
+[node name="OrbSpace" type="RigidBody3D" parent="Orbs" index="0" unique_id=1614650772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.779, 1.15, 0.45)
+freeze = true
+script = ExtResource("25_orb")
+target = ExtResource("14_j5uhd")
+
+[node name="OrbDesert" type="RigidBody3D" parent="Orbs" index="1" unique_id=2140141494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.779, 1.15, 0.45)
+freeze = true
+script = ExtResource("25_orb")
+target = ExtResource("10_yi2ci")
+
+[node name="OrbOcean" type="RigidBody3D" parent="Orbs" index="2" unique_id=114107317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -0.9)
+freeze = true
+script = ExtResource("25_orb")
+target = ExtResource("9_rkocw")
+
+[node name="space_particles" type="CPUParticles3D" parent="." index="18" unique_id=655265163]
+visible = false
+script = ExtResource("26_part")
+
+[node name="desert_particles" type="CPUParticles3D" parent="." index="19" unique_id=36652819]
+visible = false
+script = ExtResource("26_part")
+style = 1
+
+[node name="ocean_particles" type="CPUParticles3D" parent="." index="20" unique_id=752778314]
+visible = false
+script = ExtResource("26_part")
+style = 2
+
+[node name="RoomDirector" type="Node" parent="." index="21" unique_id=2017210859 node_paths=PackedStringArray("scene_manager", "wall", "terminal", "sfx")]
+script = ExtResource("27_dir")
+scene_manager = NodePath("../SceneManager")
+wall = NodePath("../HexWall")
+terminal = NodePath("../Dais/Terminal")
+sfx = NodePath("../Sfx")
 
 [editable path="XROrigin3D/LeftHand/LeftHand"]
 [editable path="XROrigin3D/LeftHand/LeftHand/Hand_Nails_low_L"]

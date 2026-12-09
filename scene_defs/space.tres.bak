@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SceneDef" format=3 uid="uid://d1kq2gjjn8ktj"]
+
+[ext_resource type="Script" uid="uid://d31y18ipn4xe2" path="res://scripts/scene_def.gd" id="1_def"]
+[ext_resource type="Texture2D" uid="uid://bc6ec3wu56tln" path="res://assets/space.png" id="2_sky"]
+
+[resource]
+script = ExtResource("1_def")
+id = &"space"
+sky = ExtResource("2_sky")
+show_asteroid = true
+show_tree = true
+sun_rotation_deg = Vector3(-9.7, 100, 0)
+sun_energy = 2.0
+ambient_energy = 0.1

@@ -77,6 +77,29 @@ ui_down={
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 
+[shader_globals]
+
+energy_radius={
+"type": "float",
+"value": 0.0
+}
+energy_color={
+"type": "color",
+"value": Color(0.45, 0.55, 0.75, 1)
+}
+energy_level={
+"type": "float",
+"value": 0.25
+}
+room_beacon={
+"type": "float",
+"value": 0.0
+}
+room_center={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+
 [xr]
 
 openxr/enabled=true
